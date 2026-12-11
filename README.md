@@ -235,13 +235,19 @@ class CyberSecurityAnalyst:
 
 ---
 
+
+---
+
 ## `07 // CONTRIBUTION_ACTIVITY`
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ranejai954&bg_color=0d1117&color=00ff41&line=00ff41&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
+<img src="https://gitshine.com/graph?username=ranejai954&bg_color=0d1117&color=00ff41&line=00ff41&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
 
 </div>
+
+---
+
 
 ---
 
