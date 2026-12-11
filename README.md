@@ -216,19 +216,20 @@ class CyberSecurityAnalyst:
 ---
 
 
+
 ---
 
 ## `06 // GITHUB_ACTIVITY`
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ran​ejai954&show_icons=true&theme=dark&hide_border=true&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9&bg_color=0d1117" width="49%" alt="GitHub Statistics"/>
+<img src="https://gitshine.com/api?username=ranejai954&show_icons=true&theme=dark&hide_border=true&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9&bg_color=0d1117" width="49%" alt="GitHub Statistics"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ran​ejai954&layout=compact&theme=dark&hide_border=true&title_color=00ff41&text_color=c9d1d9&bg_color=0d1117" width="40%" alt="Top Languages"/>
+<img src="https://gitshine.com/api/top-langs/?username=ranejai954&layout=compact&theme=dark&hide_border=true&title_color=00ff41&text_color=c9d1d9&bg_color=0d1117" width="40%" alt="Top Languages"/>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=ran​ejai954&theme=dark&hide_border=true&ring=00ff41&fire=00ff41&currStreakLabel=00ff41" width="70%" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com/?user=ranejai954&theme=dark&hide_border=true&ring=00ff41&fire=00ff41&currStreakLabel=00ff41" width="70%" alt="GitHub Streak"/>
 
 </div>
 
@@ -238,11 +239,12 @@ class CyberSecurityAnalyst:
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ran​ejai954&bg_color=0d1117&color=00ff41&line=00ff41&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ranejai954&bg_color=0d1117&color=00ff41&line=00ff41&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
 
 </div>
 
 ---
+
 
 
 ## `08 // CONTRIBUTION_SNAKE`
