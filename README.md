@@ -235,7 +235,8 @@ class CyberSecurityAnalyst:
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ranejai954&bg_color=0D1117&color=00FF41&line=00FF41&point=FFFFFF&area_color=00FF41&area=true&hide_border=true" width="100%" alt="Contribution graph"/>
+<img src="<img src="https://github.io" width="100%" alt="Contribution graph"/>
+"/>
 
 </div>
 
