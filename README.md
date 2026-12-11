@@ -218,15 +218,10 @@ class CyberSecurityAnalyst:
 ## `06 // GITHUB_ACTIVITY`
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=ranejai954&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9&rank_icon=github" width="49%" alt="GitHub statistics"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranejai954&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9" width="40%" alt="Top languages"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=ranejai954&hide_border=true&background=0D1117&stroke=00FF41&ring=00FF41&fire=00FF41&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00FF41&sideLabels=00FF41&dates=808080" width="70%" alt="GitHub streak"/>
-
+  <img src="https://vercel.app" width="49%" alt="GitHub statistics"/>
+  <img src="https://vercel.app" width="40%" alt="Top languages"/>
+  <br/><br/>
+  <img src="https://demolab.com" width="70%" alt="GitHub streak"/>
 </div>
 
 ---
@@ -234,9 +229,7 @@ class CyberSecurityAnalyst:
 ## `07 // CONTRIBUTION_ACTIVITY`
 
 <div align="center">
-
-<img src="https://github.io" width="100%" alt="Contribution graph"/>
-
+  <img src="https://workers.dev" width="100%" alt="Contribution graph"/>
 </div>
 
 ---
