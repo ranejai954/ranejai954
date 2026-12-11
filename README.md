@@ -235,8 +235,7 @@ class CyberSecurityAnalyst:
 
 <div align="center">
 
-<img src="<img src="https://github.io" width="100%" alt="Contribution graph"/>
-"/>
+<img src="https://github.io" width="100%" alt="Contribution graph"/>
 
 </div>
 
